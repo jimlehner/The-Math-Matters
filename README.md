@@ -1,21 +1,45 @@
-# The Math Matters
+# Same Parts, New Supplier
 
-This repository contains the Python code and supporting files used to reproduce select figures for the essay published by the **The Math Matters** newsletter.
+This repository contains supporting files for *The Math Matters* essay **Same Parts, New Supplier**.
 
-To browse the existing publications, visit [The Math Matters](https://themathmatters.substack.com/).
+To read the full essay visit [The Math Matters](https://themathmatters.substack.com/).
 
-![The Math Matters](figures/math_matters_logo_A.png)
+![Mean and Median](figures/fig_socket_contact.png)
 
-## About The Math Matters
+## About the Essay
 
-The Math Matters is where I (Jim Lehner) discuss the tools and techniques that make understanding variation possible. Chief among the tools discussed here is the process behavior chart (aka control charts). The process behavior chart is the only tool capable of discriminating between the two types of variation: common causes of routine variation and assignable causes of exceptional variation. As such, it is the only tool that allows us to anticipate the future based on the past.
+This essay uses socket contact inner diameter (ID) measurements to evaluate if a business relationship is worth pursuing with a new supplier. Among other topics, the essay:
 
-![XmR chart](figures/xchart_example.png)
+- Characterizes the underlying causal system that produced the ID measurements using an XmR chart
+- Visualizes the relationship between the measurements and the specifications using  a process histogram
+- Calculates the binomial point estimate for the fraction nonconforming
+- Calculates the performance ratio (Pp)
 
-Since, at its core, management is prediction, the ability to characterize and predict future process behavior (within limits) or take action before the train goes off the rails is invaluable. It ensures that when the economic viability of our processes is in doubt, the appropriate actions are taken before chaos ensues.
+## Repository Contents
 
-## Other Stuff
+The repository contains a combination of Python code, data, figures, and Excel files.
 
-Want to learn more about reducing costs and improving the quality of manufactured products? Click the link below to visit The Broken Quality Initiative. There you will find books, essays, and other resources that explore how understanding variation is the key to manufacturing products of world-class quality.
-
-[BrokenQuality.com](https://brokenquality.com/).
+```
+├── README.md
+├── data/
+│   ├── hydrix-cell-voltage.csv
+│   └── socket_contact_measurements.csv
+├── equations/
+│   ├── EQ_binomial_point_estimate.png
+│   ├── EQ_percent_greater_than_calculation.png
+│   ├── EQ_performance_ratio_example.png
+│   ├── EQ_performance_ratio_formula.png
+│   └── EQ_xmr_chart_process_limit_formulas.png
+├── excel/
+│   └── socket_contact_analysis.xlsx
+├── notebooks/
+│   └── same_parts_new_supplier.ipynb
+└── figures/
+    ├── fig_inner_diameter_xmr_chart.png
+    ├── fig_kde_annotated.png
+    ├── fig_process_behavior_and_capability_chart.png
+    ├── fig_process_histogram.png
+    ├── fig_socket_contact.png
+    ├── fig_same_parts_new_supplier.png
+    └── fig_socket_contact_ID_table.png
+```
